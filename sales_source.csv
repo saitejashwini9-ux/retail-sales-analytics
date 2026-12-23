@@ -1,0 +1,5 @@
+order_id,product,quantity,unit_price,gross_sales
+5001,Laptop,2,60000,120000
+5002,Smartphone,1,25000,25000
+5003,Office Chair,4,5500,22000
+5004,Headphones,3,2500,7500
